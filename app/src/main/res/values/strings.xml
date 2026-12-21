@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FluxData</string>
+    <string name="widget_label">FluxData — Suivi de forfait</string>
+    <string name="channel_alerts_name">Alertes de forfait</string>
+    <string name="channel_alerts_desc">Notifications à 50 %, 80 %, 100 % du forfait et pics quotidiens par application</string>
+    <string name="channel_speed_name">Vitesse en temps réel</string>
+    <string name="channel_speed_desc">Notification discrète affichant le débit descendant et montant</string>
+</resources>

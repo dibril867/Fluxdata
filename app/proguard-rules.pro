@@ -1,0 +1,2 @@
+-keep class com.github.mikephil.charting.** { *; }
+-keepattributes *Annotation*
